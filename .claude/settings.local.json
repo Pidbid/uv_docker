@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git remote set-url:*)",
+      "WebFetch(domain:mirrors.tuna.tsinghua.edu.cn)",
+      "mcp__chrome-devtools__new_page",
+      "mcp__chrome-devtools__take_snapshot"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
